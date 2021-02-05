@@ -13,7 +13,7 @@
 - [Handle return value](https://github.com/qingqingqingli/libasm/wiki#handle-return-value)
 - [Difference between 32-bit code and 64-bit code](https://github.com/qingqingqingli/libasm/wiki#difference-between-32-bit-code-and-64-bit-code)
 - [Calling an asm function from C](https://github.com/qingqingqingli/libasm/wiki#calling-an-asm-function-from-c-source)
-- [Resources]()
+- [Resources](https://github.com/qingqingqingli/libasm/wiki#resources)
 
 ### Intro to assembly language
 
