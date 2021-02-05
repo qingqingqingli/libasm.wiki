@@ -34,7 +34,7 @@
 
 ### Compilation stages
 
-[![compilation_stage](https://github.com/qingqingqingli/readme_images/blob/master/liasm_0.png)](https://github.com/qingqingqingli/libasm)
+[![compilation_stage](https://github.com/qingqingqingli/readme_images/blob/master/liasm_0.png)](https://github.com/qingqingqingli/libasm/wiki)
 
 
 ### 80x86 instructions
