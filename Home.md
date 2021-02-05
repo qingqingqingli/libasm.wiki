@@ -1,16 +1,18 @@
 ## Table of content
 
-- [Intro to assembly language]()
-- [NASM (Netwide Assembler)]()
-- [Compilation stages]()
-- [80x86 instructions]()
-- [X86 architecture]()
-- [Operands]()
-- [Registers]()
-- [Instruction pointer]()
-- [Memory access and stack operation]()
-- [Functions]()
-- [Handle return value]()
+- [Intro to assembly language](https://github.com/qingqingqingli/libasm/wiki#intro-to-assembly-language)
+- [NASM (Netwide Assembler)](https://github.com/qingqingqingli/libasm/wiki#nasm-netwide-assembler)
+- [Compilation stages](https://github.com/qingqingqingli/libasm/wiki#compilation-stages)
+- [80x86 instructions](https://github.com/qingqingqingli/libasm/wiki#80x86-instructions)
+- [X86 architecture](https://github.com/qingqingqingli/libasm/wiki#x86-architecture)
+- [Operands](https://github.com/qingqingqingli/libasm/wiki#operands)
+- [Registers](https://github.com/qingqingqingli/libasm/wiki#registers)
+- [Instruction pointer](https://github.com/qingqingqingli/libasm/wiki#instruction-pointer)
+- [Memory access and stack operation](https://github.com/qingqingqingli/libasm/wiki#memory-access-and-stack-operation)
+- [Functions](https://github.com/qingqingqingli/libasm/wiki#functions)
+- [Handle return value](https://github.com/qingqingqingli/libasm/wiki#handle-return-value)
+- [Difference between 32-bit code and 64-bit code](https://github.com/qingqingqingli/libasm/wiki#difference-between-32-bit-code-and-64-bit-code)
+- [Calling an asm function from C](https://github.com/qingqingqingli/libasm/wiki#calling-an-asm-function-from-c-source)
 - [Resources]()
 
 ### Intro to assembly language
@@ -484,7 +486,7 @@ mov rdx,1    ; ... and the third arg. is stored in rdx
 syscall
 ```
 
-### Calling an asm function from C [source](https://banisterfiend.wordpress.com/2008/08/15/calling-an-asm-function-from-c/)
+### Calling an asm function from C ([source](https://banisterfiend.wordpress.com/2008/08/15/calling-an-asm-function-from-c/))
 
 - When we call our function from C, the C compiler will push the parameters onto the stack, and our asm program must look there to fetch them.
 
@@ -503,6 +505,7 @@ The stack-related operations therefore are the pushing of parameters, the pushin
 
 After these operations the stack will look like this:
 
+```shell
 ------top of stack------
 *old ebp
 *return_address
@@ -512,7 +515,7 @@ After these operations the stack will look like this:
 *parameter N
 .....
 -------------------------
-
+```
 
 ### Resources
 - [Intro to x86 Assembly Language](https://www.youtube.com/watch?v=wLXIWKUWpSs&list=PLmxT2pVYo5LB5EzTPZGfFN0c2GDiSXgQe)
